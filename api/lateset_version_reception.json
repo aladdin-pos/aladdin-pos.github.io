@@ -1,11 +1,11 @@
 {
     "active": true,
-    "apk_link": "https://aladdin-pos.github.io/assets/files/reception/android/A_Reception_V1018_Android.apk",
-    "windows_link": "https://aladdin-pos.github.io/assets/files/reception/windowns/A_Reception_V1018_Desktop.exe",
+    "apk_link": "https://aladdin-pos.github.io/assets/files/reception/android/A_Reception_V1019_Android.apk",
+    "windows_link": "https://aladdin-pos.github.io/assets/files/reception/windowns/A_Reception_V1019_Desktop.exe",
     "is_required": false,
-    "version": "V1.0.18",
-    "version_code": 19,
-    "note": "Bổ sung lí do huỷ lịch đặt bàn",
-    "time_release": "2026-11-18",
+    "version": "V1.0.19",
+    "version_code": 20,
+    "note": "Bổ sung Ghi chú nhà hàng",
+    "time_release": "2026-12-09",
     "only": []
 }
