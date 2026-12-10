@@ -555,7 +555,7 @@
         "ip": "http://192.168.1.230:1904/api",
         "name": "Hoa Thiên 01 - SG",
         "order_online": true,
-        "style": 2,
+        "style": 0,
         "is_local": false,
         "active": true,
         "tags": "HT-SG"
