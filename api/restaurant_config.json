@@ -550,6 +550,17 @@
         "tags": "GM-HN"
     },
     {
+        "id_ref": "HTSG01",
+        "address": "51 - 53 Nguyễn Thị Thập",
+        "ip": "http://192.168.1.230:1904/api",
+        "name": "Hoa Thiên 01 - SG",
+        "order_online": true,
+        "style": 2,
+        "is_local": false,
+        "active": true,
+        "tags": "HT-SG"
+    },
+    {
         "id_ref": "KN-SG1",
         "address": "Số 9, Thoại Ngọc Hầu, Hòa Thạnh, Tân Phú",
         "ip": "http://192.168.1.250:1904/api",
