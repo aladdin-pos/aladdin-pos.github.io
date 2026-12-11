@@ -1,5 +1,5 @@
 {
-    "active": false,
+    "active": true,
     "apk_link": "https://github.com/aladdin-pos/aladdin-pos.github.io/releases/download/APOS-306-96/APOS_V306_Tablet.apk",
     "windows_link": "https://github.com/aladdin-pos/aladdin-pos.github.io/releases/download/APOS-306-96/APOS_V306_Desktop.exe",
     "is_required": true,
