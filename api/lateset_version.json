@@ -1,11 +1,13 @@
 {
-    "active": true,
-    "apk_link": "https://github.com/aladdin-pos/aladdin-pos.github.io/releases/download/APOS305-95/APOS_V305_Tablet.apk",
-    "windows_link": "https://github.com/aladdin-pos/aladdin-pos.github.io/releases/download/APOS305-95/APOS_V305_Desktop.exe",
+    "active": false,
+    "apk_link": "https://github.com/aladdin-pos/aladdin-pos.github.io/releases/download/APOS-306-96/APOS_V306_Tablet.apk",
+    "windows_link": "https://github.com/aladdin-pos/aladdin-pos.github.io/releases/download/APOS-306-96/APOS_V306_Desktop.exe",
     "is_required": true,
-    "version": "V3.0.5",
-    "version_code": 95,
+    "version": "V3.0.6",
+    "version_code": 96,
     "note": "Thông tin cập nhật vui lòng kiểm tra trong nhóm Zalo",
-    "time_release": "2026-11-19",
-    "only": []
+    "time_release": "2026-12-11",
+    "only": [
+        143
+    ]
 }
