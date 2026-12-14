@@ -1056,6 +1056,17 @@
         "tags": "LW-HN"
     },
     {
+        "id_ref": "LWHN26",
+        "address": "LA CASTA VĂN PHÚ",
+        "ip": "http://192.168.1.250:1904/api",
+        "name": "Long Wang 26 - HN",
+        "order_online": true,
+        "style": 2,
+        "is_local": false,
+        "active": true,
+        "tags": "LW-HN"
+    },
+    {
         "id_ref": "LWHP03",
         "address": "Aeon Mall Hải Dương",
         "ip": "http://192.168.1.250:1904/api",
