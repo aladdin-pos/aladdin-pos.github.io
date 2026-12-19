@@ -58,6 +58,10 @@
             {
                 "key": "LW-QN",
                 "name": "Quảng Ninh"
+            },
+            {
+                "key": "LW-HUE",
+                "name": "Huế"
             }
         ]
     },

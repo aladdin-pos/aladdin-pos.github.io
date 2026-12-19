@@ -1078,6 +1078,17 @@
         "tags": "LW-HP"
     },
     {
+        "id_ref": "LWHP04",
+        "address": "Vincom Royal Island",
+        "ip": "http://192.168.1.250:1904/api",
+        "name": "Long Wang 04 - HP",
+        "order_online": true,
+        "style": 2,
+        "is_local": false,
+        "active": true,
+        "tags": "LW-HP"
+    },
+    {
         "id_ref": "LWKH1",
         "address": "Vincom Trần Phú, NT, Khánh Hoà",
         "ip": "http://192.168.1.250:1904/api",
@@ -1329,6 +1340,17 @@
         "is_local": false,
         "active": true,
         "tags": "LW-SG"
+    },
+    {
+        "id_ref": "LWTT01",
+        "address": "Aeon Mall Huế",
+        "ip": "http://192.168.1.240:1904/api",
+        "name": "Long Wang 1 - Huế",
+        "order_online": true,
+        "style": 2,
+        "is_local": false,
+        "active": true,
+        "tags": "LW-HUE"
     },
     {
         "id_ref": "Local136LW",
