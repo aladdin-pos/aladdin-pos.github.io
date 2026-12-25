@@ -1355,8 +1355,8 @@
     {
         "id_ref": "Local136LW",
         "address": "NHÀ HÀNG KHÔNG CHỌN CÁI NÀY",
-        "ip": "http://192.168.10.108:1904/api",
-        "name": "Local DEV 108:1904",
+        "ip": "http://192.168.10.168:1904/api",
+        "name": "Local DEV 168:1904",
         "order_online": false,
         "style": 10,
         "is_local": false,
