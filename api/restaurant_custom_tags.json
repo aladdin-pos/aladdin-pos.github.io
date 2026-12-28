@@ -193,6 +193,19 @@
         ]
     },
     {
+        "brand": "Hoa Thiên",
+        "locations": [
+            {
+                "key": "HT-HN",
+                "name": "Hà Nội"
+            },
+            {
+                "key": "HT-SG",
+                "name": "Sài Gòn"
+            }
+        ]
+    },
+    {
         "brand": "Khác",
         "locations": [
             {

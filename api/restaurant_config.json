@@ -550,6 +550,17 @@
         "tags": "GM-HN"
     },
     {
+        "id_ref": "HTHN01",
+        "address": "Vincom Phạm Ngọc Thạch",
+        "ip": "http://192.168.1.230:1904/api",
+        "name": "Hoa Thiên 01 - HN",
+        "order_online": true,
+        "style": 11,
+        "is_local": false,
+        "active": true,
+        "tags": "HT-HN"
+    },
+    {
         "id_ref": "HTSG01",
         "address": "51 - 53 Nguyễn Thị Thập",
         "ip": "http://192.168.1.230:1904/api",
